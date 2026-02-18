@@ -1,0 +1,14 @@
+apiVersion: cache.db.com/v1
+kind: Db
+metadata:
+  labels:
+    app.kubernetes.io/name: db-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: db-sample
+spec:
+  dbtype: "redis"
+  user: "admin1"
+  password: "1234"
+  dbname: "dododo"
+  storage: "1Gi"
+  version: "latest"
